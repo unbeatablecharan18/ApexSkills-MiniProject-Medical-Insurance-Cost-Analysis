@@ -1,0 +1,6 @@
+Insight,Evidence,Business_Implication
+Smoking status and observed charges,"Mean charges: smokers $32,050.23 (n=274); non-smokers $8,440.66 (n=1,063); 279.71% difference relative to non-smoker mean.",Useful for descriptive portfolio segmentation and considering supportive wellness or customer-support programs; the association is not causal evidence.
+Age and observed charges,"Age-charge Pearson correlation 0.2983; mean charges rise from $9,115.28 at ages 18-29 to $20,824.97 at ages 60+.",Supports monitoring age-band portfolio patterns and planning appropriate customer health-management support.
+BMI and observed charges,BMI-charge Pearson correlation 0.1984.,BMI may provide context as one of several analytical inputs; it should not be treated as a standalone decision rule.
+Regional mean charge variation,"Southeast $14,735.41; northeast $13,406.38; northwest $12,450.84; southwest $12,346.94.",Regional summaries can support portfolio monitoring and investigation of contextual differences without assuming location causes cost variation.
+Children have a weak linear association with charges,"Children-charge Pearson correlation 0.0674; group averages are non-monotonic (0 children $12,384.70; 3 children $15,355.32; 5 children $8,786.04, n=18).",Treat number of children as limited descriptive context; small groups warrant caution when comparing averages.
