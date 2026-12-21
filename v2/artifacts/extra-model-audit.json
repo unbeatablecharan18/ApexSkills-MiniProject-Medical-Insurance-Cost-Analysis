@@ -1,0 +1,1430 @@
+{
+  "version": "2.0.0",
+  "data_sha256": "6e3894cf7d9210613f62c866684055decea694345cd4f244ecd7167041578c68",
+  "dataset_rows": 1337,
+  "fit_rows": 855,
+  "calibration_rows": 214,
+  "test_rows": 268,
+  "selected_model": "Gradient Boosting",
+  "comparison": [
+    {
+      "model": "Gradient Boosting",
+      "cv_rmse": 4549.353533836243,
+      "cv_std": 672.5221622352019,
+      "params": {
+        "regressor__learning_rate": 0.05,
+        "regressor__max_depth": 2,
+        "regressor__n_estimators": 150
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cv_rmse": 4568.53497671543,
+      "cv_std": 654.4742584792049,
+      "params": {
+        "regressor__max_depth": 8,
+        "regressor__min_samples_leaf": 12
+      }
+    },
+    {
+      "model": "Hist Gradient Boosting",
+      "cv_rmse": 4637.786290265694,
+      "cv_std": 650.9417714803526,
+      "params": {
+        "regressor__l2_regularization": 2,
+        "regressor__max_leaf_nodes": 7
+      }
+    },
+    {
+      "model": "CatBoost",
+      "cv_rmse": 4651.070859623875,
+      "cv_std": 664.4534440773543,
+      "params": {
+        "regressor__depth": 3,
+        "regressor__iterations": 100
+      }
+    },
+    {
+      "model": "Decision Tree",
+      "cv_rmse": 4728.140789232773,
+      "cv_std": 649.958129864949,
+      "params": {
+        "regressor__max_depth": 5,
+        "regressor__min_samples_leaf": 15
+      }
+    },
+    {
+      "model": "Ridge",
+      "cv_rmse": 4788.802919301596,
+      "cv_std": 477.59873817664817,
+      "params": {
+        "regressor__alpha": 0.1
+      }
+    },
+    {
+      "model": "Lasso",
+      "cv_rmse": 4788.958610426935,
+      "cv_std": 476.0896754300877,
+      "params": {
+        "regressor__alpha": 1
+      }
+    },
+    {
+      "model": "Linear Regression",
+      "cv_rmse": 4789.438550635208,
+      "cv_std": 475.9155658528098,
+      "params": {}
+    },
+    {
+      "model": "XGBoost",
+      "cv_rmse": 4810.506933453604,
+      "cv_std": 645.3410189229153,
+      "params": {
+        "regressor__max_depth": 2,
+        "regressor__n_estimators": 100
+      }
+    },
+    {
+      "model": "Polynomial Regression",
+      "cv_rmse": 4820.113621901827,
+      "cv_std": 543.3654877116936,
+      "params": {}
+    },
+    {
+      "model": "Elastic Net",
+      "cv_rmse": 5649.039003897941,
+      "cv_std": 368.93142285495037,
+      "params": {
+        "regressor__alpha": 1,
+        "regressor__l1_ratio": 0.7
+      }
+    },
+    {
+      "model": "Mean baseline",
+      "cv_rmse": 11833.616595048505,
+      "cv_std": 647.8615348100628,
+      "params": {}
+    }
+  ],
+  "test": {
+    "mae": 2398.8634115754135,
+    "rmse": 4204.477163153028,
+    "r2": 0.9037983954014083,
+    "bias": -60.14842261764597
+  },
+  "interval": {
+    "nominal": 0.9,
+    "radius": 8237.581109245635,
+    "test_coverage": 0.9291044776119403,
+    "calibration_n": 214
+  },
+  "high_cost": {
+    "n": 27,
+    "mae": 3235.4915956124933,
+    "rmse": 5851.554075136665,
+    "r2": 0.08023317595374524,
+    "bias": 1937.1629462714623
+  },
+  "subgroups": [
+    {
+      "feature": "sex",
+      "group": "female",
+      "n": 143,
+      "mae": 2372.975004459687,
+      "rmse": 4309.9275426165905,
+      "r2": 0.8901908457178384,
+      "bias": -40.01197629077059,
+      "coverage": 0.9300699300699301
+    },
+    {
+      "feature": "sex",
+      "group": "male",
+      "n": 125,
+      "mae": 2428.4797493158044,
+      "rmse": 4080.501318529244,
+      "r2": 0.9163691531823537,
+      "bias": -83.18451721559146,
+      "coverage": 0.928
+    },
+    {
+      "feature": "smoker",
+      "group": "no",
+      "n": 208,
+      "mae": 2342.1342650505494,
+      "rmse": 3900.8669019635036,
+      "r2": 0.5206925163093206,
+      "bias": -390.60587403801696,
+      "coverage": 0.9326923076923077
+    },
+    {
+      "feature": "smoker",
+      "group": "yes",
+      "n": 60,
+      "mae": 2595.524452861608,
+      "rmse": 5119.436400760417,
+      "r2": 0.8133047054465761,
+      "bias": 1085.437408972973,
+      "coverage": 0.9166666666666666
+    },
+    {
+      "feature": "region",
+      "group": "northeast",
+      "n": 71,
+      "mae": 2846.1440554895544,
+      "rmse": 5011.1263852229295,
+      "r2": 0.8077514869599044,
+      "bias": 740.7931342106087,
+      "coverage": 0.8873239436619719
+    },
+    {
+      "feature": "region",
+      "group": "northwest",
+      "n": 60,
+      "mae": 2382.4373940087307,
+      "rmse": 4728.045800283943,
+      "r2": 0.887887632579257,
+      "bias": 28.086257916400623,
+      "coverage": 0.9333333333333333
+    },
+    {
+      "feature": "region",
+      "group": "southeast",
+      "n": 77,
+      "mae": 2299.8679268689016,
+      "rmse": 3529.2418497795675,
+      "r2": 0.9471085804122741,
+      "bias": -447.9565226935781,
+      "coverage": 0.935064935064935
+    },
+    {
+      "feature": "region",
+      "group": "southwest",
+      "n": 60,
+      "mae": 2013.0515392170541,
+      "rmse": 3302.4072398787134,
+      "r2": 0.9316802790916444,
+      "bias": -598.4768836343478,
+      "coverage": 0.9666666666666667
+    },
+    {
+      "feature": "age",
+      "group": "18\u201329",
+      "n": 82,
+      "mae": 2274.5710706523287,
+      "rmse": 3590.0678017331384,
+      "r2": 0.8619923152314001,
+      "bias": -590.9153965538515,
+      "coverage": 0.9390243902439024
+    },
+    {
+      "feature": "age",
+      "group": "30\u201349",
+      "n": 106,
+      "mae": 2186.1074141873983,
+      "rmse": 4113.383540448504,
+      "r2": 0.9162696818963991,
+      "bias": -58.73489042197191,
+      "coverage": 0.9433962264150944
+    },
+    {
+      "feature": "age",
+      "group": "50\u201364",
+      "n": 80,
+      "mae": 2808.164757560695,
+      "rmse": 4856.990171950324,
+      "r2": 0.8666367053945279,
+      "bias": 482.01479550769636,
+      "coverage": 0.9
+    }
+  ],
+  "importance": [
+    {
+      "feature": "smoker",
+      "rmse_increase": 12151.81205161091
+    },
+    {
+      "feature": "bmi",
+      "rmse_increase": 3804.1008783693605
+    },
+    {
+      "feature": "age",
+      "rmse_increase": 2655.8295692653396
+    },
+    {
+      "feature": "children",
+      "rmse_increase": 226.2022877862195
+    },
+    {
+      "feature": "region",
+      "rmse_increase": 20.2406099834232
+    },
+    {
+      "feature": "sex",
+      "rmse_increase": 6.8644383574672245
+    }
+  ],
+  "baseline": {
+    "age": 39,
+    "sex": "male",
+    "bmi": 30.21,
+    "children": 1,
+    "smoker": "no",
+    "region": "southeast"
+  },
+  "bounds": {
+    "age": [
+      18.0,
+      64.0
+    ],
+    "bmi": [
+      15.96,
+      53.13
+    ],
+    "children": [
+      0.0,
+      5.0
+    ]
+  },
+  "train_profile": {
+    "age": {
+      "mean": 39.1859649122807,
+      "std": 13.857058481675516
+    },
+    "bmi": {
+      "mean": 30.571368421052632,
+      "std": 6.19638285444509
+    },
+    "children": {
+      "mean": 1.1169590643274854,
+      "std": 1.2041614482303757
+    }
+  },
+  "train_categories": {
+    "sex": {
+      "male": 0.5251461988304094,
+      "female": 0.47485380116959064
+    },
+    "smoker": {
+      "no": 0.7929824561403509,
+      "yes": 0.20701754385964913
+    },
+    "region": {
+      "southeast": 0.27134502923976606,
+      "southwest": 0.24912280701754386,
+      "northeast": 0.2432748538011696,
+      "northwest": 0.23625730994152047
+    }
+  },
+  "points": [
+    {
+      "actual": 8688.86,
+      "predicted": 10192.48
+    },
+    {
+      "actual": 5708.87,
+      "predicted": 6933.28
+    },
+    {
+      "actual": 11436.74,
+      "predicted": 12447.5
+    },
+    {
+      "actual": 38746.36,
+      "predicted": 39306.46
+    },
+    {
+      "actual": 4463.21,
+      "predicted": 6089.64
+    },
+    {
+      "actual": 9304.7,
+      "predicted": 11711.66
+    },
+    {
+      "actual": 38511.63,
+      "predicted": 39572.27
+    },
+    {
+      "actual": 2150.47,
+      "predicted": 3382.29
+    },
+    {
+      "actual": 7345.73,
+      "predicted": 9318.64
+    },
+    {
+      "actual": 10264.44,
+      "predicted": 11643.34
+    },
+    {
+      "actual": 13415.04,
+      "predicted": 14593.24
+    },
+    {
+      "actual": 24393.62,
+      "predicted": 24577.49
+    },
+    {
+      "actual": 37607.53,
+      "predicted": 39381.89
+    },
+    {
+      "actual": 13063.88,
+      "predicted": 14392.95
+    },
+    {
+      "actual": 24915.05,
+      "predicted": 10206.45
+    },
+    {
+      "actual": 8027.97,
+      "predicted": 9542.99
+    },
+    {
+      "actual": 1980.07,
+      "predicted": 4023.3
+    },
+    {
+      "actual": 38709.18,
+      "predicted": 39714.51
+    },
+    {
+      "actual": 3484.33,
+      "predicted": 5387.53
+    },
+    {
+      "actual": 3947.41,
+      "predicted": 5470.28
+    },
+    {
+      "actual": 1880.07,
+      "predicted": 3748.08
+    },
+    {
+      "actual": 20773.63,
+      "predicted": 21001.74
+    },
+    {
+      "actual": 9800.89,
+      "predicted": 11595.85
+    },
+    {
+      "actual": 21082.16,
+      "predicted": 21085.81
+    },
+    {
+      "actual": 55135.4,
+      "predicted": 39525.18
+    },
+    {
+      "actual": 3579.83,
+      "predicted": 6276.32
+    },
+    {
+      "actual": 43896.38,
+      "predicted": 44078.1
+    },
+    {
+      "actual": 52590.83,
+      "predicted": 44677.01
+    },
+    {
+      "actual": 9778.35,
+      "predicted": 11262.78
+    },
+    {
+      "actual": 10736.87,
+      "predicted": 12028.53
+    },
+    {
+      "actual": 4347.02,
+      "predicted": 4834.07
+    },
+    {
+      "actual": 9048.03,
+      "predicted": 11075.54
+    },
+    {
+      "actual": 1711.03,
+      "predicted": 3660.33
+    },
+    {
+      "actual": 12333.83,
+      "predicted": 15174.76
+    },
+    {
+      "actual": 63770.43,
+      "predicted": 46976.31
+    },
+    {
+      "actual": 9872.7,
+      "predicted": 10900.72
+    },
+    {
+      "actual": 4687.8,
+      "predicted": 7068.06
+    },
+    {
+      "actual": 5693.43,
+      "predicted": 6306.56
+    },
+    {
+      "actual": 21195.82,
+      "predicted": 21521.94
+    },
+    {
+      "actual": 8233.1,
+      "predicted": 9641.62
+    },
+    {
+      "actual": 2755.02,
+      "predicted": 3942.83
+    },
+    {
+      "actual": 19798.05,
+      "predicted": 19041.22
+    },
+    {
+      "actual": 42124.52,
+      "predicted": 41822.8
+    },
+    {
+      "actual": 9964.06,
+      "predicted": 11178.93
+    },
+    {
+      "actual": 9193.84,
+      "predicted": 10477.9
+    },
+    {
+      "actual": 3161.45,
+      "predicted": 4222.21
+    },
+    {
+      "actual": 2217.6,
+      "predicted": 3577.75
+    },
+    {
+      "actual": 7337.75,
+      "predicted": 8929.88
+    },
+    {
+      "actual": 4133.64,
+      "predicted": 5514.54
+    },
+    {
+      "actual": 6338.08,
+      "predicted": 8673.02
+    },
+    {
+      "actual": 4349.46,
+      "predicted": 6350.43
+    },
+    {
+      "actual": 5757.41,
+      "predicted": 6669.2
+    },
+    {
+      "actual": 21771.34,
+      "predicted": 22927.07
+    },
+    {
+      "actual": 1391.53,
+      "predicted": 3202.6
+    },
+    {
+      "actual": 7160.09,
+      "predicted": 9115.34
+    },
+    {
+      "actual": 7731.43,
+      "predicted": 9728.81
+    },
+    {
+      "actual": 9957.72,
+      "predicted": 11090.8
+    },
+    {
+      "actual": 3594.17,
+      "predicted": 5514.54
+    },
+    {
+      "actual": 38282.75,
+      "predicted": 40336.34
+    },
+    {
+      "actual": 7256.72,
+      "predicted": 8719.53
+    },
+    {
+      "actual": 10977.21,
+      "predicted": 12743.07
+    },
+    {
+      "actual": 5245.23,
+      "predicted": 6453.75
+    },
+    {
+      "actual": 11187.66,
+      "predicted": 13955.62
+    },
+    {
+      "actual": 1708.93,
+      "predicted": 2870.55
+    },
+    {
+      "actual": 11411.68,
+      "predicted": 13456.06
+    },
+    {
+      "actual": 11729.68,
+      "predicted": 13954.32
+    },
+    {
+      "actual": 6079.67,
+      "predicted": 7009.38
+    },
+    {
+      "actual": 37829.72,
+      "predicted": 22160.74
+    },
+    {
+      "actual": 16297.85,
+      "predicted": 17729.14
+    },
+    {
+      "actual": 31620.0,
+      "predicted": 15857.95
+    },
+    {
+      "actual": 9991.04,
+      "predicted": 12588.67
+    },
+    {
+      "actual": 2203.47,
+      "predicted": 3655.41
+    },
+    {
+      "actual": 6858.48,
+      "predicted": 7852.66
+    },
+    {
+      "actual": 3167.46,
+      "predicted": 5064.39
+    },
+    {
+      "actual": 10796.35,
+      "predicted": 12235.81
+    },
+    {
+      "actual": 1728.9,
+      "predicted": 3181.55
+    },
+    {
+      "actual": 12574.05,
+      "predicted": 14146.02
+    },
+    {
+      "actual": 4890.0,
+      "predicted": 6521.26
+    },
+    {
+      "actual": 9182.17,
+      "predicted": 10498.27
+    },
+    {
+      "actual": 30260.0,
+      "predicted": 14376.81
+    },
+    {
+      "actual": 16796.41,
+      "predicted": 5837.47
+    },
+    {
+      "actual": 12592.53,
+      "predicted": 15035.6
+    },
+    {
+      "actual": 12741.17,
+      "predicted": 14612.4
+    },
+    {
+      "actual": 18806.15,
+      "predicted": 9931.76
+    },
+    {
+      "actual": 29523.17,
+      "predicted": 26996.18
+    },
+    {
+      "actual": 12925.89,
+      "predicted": 16069.24
+    },
+    {
+      "actual": 3645.09,
+      "predicted": 4379.3
+    },
+    {
+      "actual": 1719.44,
+      "predicted": 3750.71
+    },
+    {
+      "actual": 1984.45,
+      "predicted": 3374.67
+    },
+    {
+      "actual": 1824.29,
+      "predicted": 3803.33
+    },
+    {
+      "actual": 13919.82,
+      "predicted": 16157.37
+    },
+    {
+      "actual": 18765.88,
+      "predicted": 20133.83
+    },
+    {
+      "actual": 5615.37,
+      "predicted": 5510.46
+    },
+    {
+      "actual": 1526.31,
+      "predicted": 2895.66
+    },
+    {
+      "actual": 1743.21,
+      "predicted": 3256.63
+    },
+    {
+      "actual": 43254.42,
+      "predicted": 43049.7
+    },
+    {
+      "actual": 9504.31,
+      "predicted": 12326.25
+    },
+    {
+      "actual": 8232.64,
+      "predicted": 9641.62
+    },
+    {
+      "actual": 1674.63,
+      "predicted": 3202.6
+    },
+    {
+      "actual": 8604.48,
+      "predicted": 9856.63
+    },
+    {
+      "actual": 13880.95,
+      "predicted": 14629.62
+    },
+    {
+      "actual": 12363.55,
+      "predicted": 14012.62
+    },
+    {
+      "actual": 23244.79,
+      "predicted": 24148.49
+    },
+    {
+      "actual": 11264.54,
+      "predicted": 13780.94
+    },
+    {
+      "actual": 39983.43,
+      "predicted": 39511.51
+    },
+    {
+      "actual": 1627.28,
+      "predicted": 2941.21
+    },
+    {
+      "actual": 37701.88,
+      "predicted": 39715.82
+    },
+    {
+      "actual": 17942.11,
+      "predicted": 19493.17
+    },
+    {
+      "actual": 12269.69,
+      "predicted": 14043.74
+    },
+    {
+      "actual": 4746.34,
+      "predicted": 5932.88
+    },
+    {
+      "actual": 6313.76,
+      "predicted": 7627.18
+    },
+    {
+      "actual": 12222.9,
+      "predicted": 12542.63
+    },
+    {
+      "actual": 5594.85,
+      "predicted": 6820.94
+    },
+    {
+      "actual": 6551.75,
+      "predicted": 7067.35
+    },
+    {
+      "actual": 1682.6,
+      "predicted": 2723.22
+    },
+    {
+      "actual": 1986.93,
+      "predicted": 3945.67
+    },
+    {
+      "actual": 2710.83,
+      "predicted": 4494.68
+    },
+    {
+      "actual": 1135.94,
+      "predicted": 2711.21
+    },
+    {
+      "actual": 1837.28,
+      "predicted": 3757.19
+    },
+    {
+      "actual": 10107.22,
+      "predicted": 12019.52
+    },
+    {
+      "actual": 44423.8,
+      "predicted": 43643.37
+    },
+    {
+      "actual": 12404.88,
+      "predicted": 4673.07
+    },
+    {
+      "actual": 7152.67,
+      "predicted": 9071.71
+    },
+    {
+      "actual": 5934.38,
+      "predicted": 7066.87
+    },
+    {
+      "actual": 28340.19,
+      "predicted": 9250.33
+    },
+    {
+      "actual": 6875.96,
+      "predicted": 8277.95
+    },
+    {
+      "actual": 5080.1,
+      "predicted": 5510.46
+    },
+    {
+      "actual": 13041.92,
+      "predicted": 14782.26
+    },
+    {
+      "actual": 38126.25,
+      "predicted": 38934.09
+    },
+    {
+      "actual": 48824.45,
+      "predicted": 47001.24
+    },
+    {
+      "actual": 29141.36,
+      "predicted": 27259.3
+    },
+    {
+      "actual": 7935.29,
+      "predicted": 8694.92
+    },
+    {
+      "actual": 2137.65,
+      "predicted": 3862.54
+    },
+    {
+      "actual": 11085.59,
+      "predicted": 12244.55
+    },
+    {
+      "actual": 5972.38,
+      "predicted": 6196.53
+    },
+    {
+      "actual": 4561.19,
+      "predicted": 7466.84
+    },
+    {
+      "actual": 42983.46,
+      "predicted": 46217.97
+    },
+    {
+      "actual": 19594.81,
+      "predicted": 20148.54
+    },
+    {
+      "actual": 17748.51,
+      "predicted": 19123.0
+    },
+    {
+      "actual": 2473.33,
+      "predicted": 4466.89
+    },
+    {
+      "actual": 5152.13,
+      "predicted": 6076.49
+    },
+    {
+      "actual": 4564.19,
+      "predicted": 6629.49
+    },
+    {
+      "actual": 45863.21,
+      "predicted": 43656.54
+    },
+    {
+      "actual": 25517.11,
+      "predicted": 12498.68
+    },
+    {
+      "actual": 1146.8,
+      "predicted": 2665.07
+    },
+    {
+      "actual": 5649.72,
+      "predicted": 6661.44
+    },
+    {
+      "actual": 11326.71,
+      "predicted": 5522.67
+    },
+    {
+      "actual": 7626.99,
+      "predicted": 8929.88
+    },
+    {
+      "actual": 42969.85,
+      "predicted": 45242.31
+    },
+    {
+      "actual": 13555.0,
+      "predicted": 14345.28
+    },
+    {
+      "actual": 6571.54,
+      "predicted": 7498.93
+    },
+    {
+      "actual": 6985.51,
+      "predicted": 7576.1
+    },
+    {
+      "actual": 4751.07,
+      "predicted": 5811.76
+    },
+    {
+      "actual": 14319.03,
+      "predicted": 14831.42
+    },
+    {
+      "actual": 6593.51,
+      "predicted": 8494.5
+    },
+    {
+      "actual": 34439.86,
+      "predicted": 34521.75
+    },
+    {
+      "actual": 46113.51,
+      "predicted": 43288.37
+    },
+    {
+      "actual": 9432.93,
+      "predicted": 10500.0
+    },
+    {
+      "actual": 8280.62,
+      "predicted": 10280.07
+    },
+    {
+      "actual": 8835.26,
+      "predicted": 10512.62
+    },
+    {
+      "actual": 10923.93,
+      "predicted": 12600.2
+    },
+    {
+      "actual": 5458.05,
+      "predicted": 5670.55
+    },
+    {
+      "actual": 11842.62,
+      "predicted": 12511.11
+    },
+    {
+      "actual": 12231.61,
+      "predicted": 12511.11
+    },
+    {
+      "actual": 43578.94,
+      "predicted": 43601.25
+    },
+    {
+      "actual": 39556.49,
+      "predicted": 42920.44
+    },
+    {
+      "actual": 10560.49,
+      "predicted": 12019.13
+    },
+    {
+      "actual": 17085.27,
+      "predicted": 19828.38
+    },
+    {
+      "actual": 3206.49,
+      "predicted": 4775.21
+    },
+    {
+      "actual": 3861.21,
+      "predicted": 5703.91
+    },
+    {
+      "actual": 4239.89,
+      "predicted": 5267.6
+    },
+    {
+      "actual": 1633.04,
+      "predicted": 3084.26
+    },
+    {
+      "actual": 4137.52,
+      "predicted": 4865.6
+    },
+    {
+      "actual": 11833.78,
+      "predicted": 12317.6
+    },
+    {
+      "actual": 8310.84,
+      "predicted": 10042.35
+    },
+    {
+      "actual": 32734.19,
+      "predicted": 14191.55
+    },
+    {
+      "actual": 2597.78,
+      "predicted": 4511.39
+    },
+    {
+      "actual": 8283.68,
+      "predicted": 10280.07
+    },
+    {
+      "actual": 8428.07,
+      "predicted": 9438.94
+    },
+    {
+      "actual": 10141.14,
+      "predicted": 11726.91
+    },
+    {
+      "actual": 14119.62,
+      "predicted": 16292.01
+    },
+    {
+      "actual": 2855.44,
+      "predicted": 4601.53
+    },
+    {
+      "actual": 25992.82,
+      "predicted": 13551.68
+    },
+    {
+      "actual": 11830.61,
+      "predicted": 12452.25
+    },
+    {
+      "actual": 40003.33,
+      "predicted": 39845.38
+    },
+    {
+      "actual": 10594.5,
+      "predicted": 12295.7
+    },
+    {
+      "actual": 3597.6,
+      "predicted": 5562.8
+    },
+    {
+      "actual": 3591.48,
+      "predicted": 5447.97
+    },
+    {
+      "actual": 2117.34,
+      "predicted": 3486.7
+    },
+    {
+      "actual": 38711.0,
+      "predicted": 41874.52
+    },
+    {
+      "actual": 17878.9,
+      "predicted": 4787.94
+    },
+    {
+      "actual": 23887.66,
+      "predicted": 24172.7
+    },
+    {
+      "actual": 10564.88,
+      "predicted": 12600.2
+    },
+    {
+      "actual": 4562.84,
+      "predicted": 5470.28
+    },
+    {
+      "actual": 2198.19,
+      "predicted": 3565.02
+    },
+    {
+      "actual": 1131.51,
+      "predicted": 2742.73
+    },
+    {
+      "actual": 39125.33,
+      "predicted": 39869.64
+    },
+    {
+      "actual": 20177.67,
+      "predicted": 6076.49
+    },
+    {
+      "actual": 14001.29,
+      "predicted": 16248.14
+    },
+    {
+      "actual": 15230.32,
+      "predicted": 19396.34
+    },
+    {
+      "actual": 33750.29,
+      "predicted": 34178.76
+    },
+    {
+      "actual": 16577.78,
+      "predicted": 19269.73
+    },
+    {
+      "actual": 4889.04,
+      "predicted": 5393.75
+    },
+    {
+      "actual": 20781.49,
+      "predicted": 12129.53
+    },
+    {
+      "actual": 19933.46,
+      "predicted": 20636.05
+    },
+    {
+      "actual": 5012.47,
+      "predicted": 6146.82
+    },
+    {
+      "actual": 7749.16,
+      "predicted": 8986.56
+    },
+    {
+      "actual": 7441.5,
+      "predicted": 9510.0
+    },
+    {
+      "actual": 2690.11,
+      "predicted": 4514.98
+    },
+    {
+      "actual": 41949.24,
+      "predicted": 43123.77
+    },
+    {
+      "actual": 22478.6,
+      "predicted": 22915.28
+    },
+    {
+      "actual": 9301.89,
+      "predicted": 10298.99
+    },
+    {
+      "actual": 4779.6,
+      "predicted": 5705.19
+    },
+    {
+      "actual": 7201.7,
+      "predicted": 8808.05
+    },
+    {
+      "actual": 12629.9,
+      "predicted": 14458.6
+    },
+    {
+      "actual": 14133.04,
+      "predicted": 3084.26
+    },
+    {
+      "actual": 2404.73,
+      "predicted": 3906.99
+    },
+    {
+      "actual": 6948.7,
+      "predicted": 8433.57
+    },
+    {
+      "actual": 8827.21,
+      "predicted": 10453.75
+    },
+    {
+      "actual": 2203.74,
+      "predicted": 3655.41
+    },
+    {
+      "actual": 3213.62,
+      "predicted": 4865.6
+    },
+    {
+      "actual": 46151.12,
+      "predicted": 46617.44
+    },
+    {
+      "actual": 46200.99,
+      "predicted": 46533.32
+    },
+    {
+      "actual": 14988.43,
+      "predicted": 16479.38
+    },
+    {
+      "actual": 9377.9,
+      "predicted": 10872.59
+    },
+    {
+      "actual": 46889.26,
+      "predicted": 44741.73
+    },
+    {
+      "actual": 41097.16,
+      "predicted": 42631.95
+    },
+    {
+      "actual": 9644.25,
+      "predicted": 10837.11
+    },
+    {
+      "actual": 34617.84,
+      "predicted": 34168.0
+    },
+    {
+      "actual": 4032.24,
+      "predicted": 5267.6
+    },
+    {
+      "actual": 12981.35,
+      "predicted": 14340.94
+    },
+    {
+      "actual": 35491.64,
+      "predicted": 38101.64
+    },
+    {
+      "actual": 3877.3,
+      "predicted": 5919.49
+    },
+    {
+      "actual": 5979.73,
+      "predicted": 7048.94
+    },
+    {
+      "actual": 11534.87,
+      "predicted": 12281.85
+    },
+    {
+      "actual": 8277.52,
+      "predicted": 10125.77
+    },
+    {
+      "actual": 13204.29,
+      "predicted": 14818.76
+    },
+    {
+      "actual": 1629.83,
+      "predicted": 3280.96
+    },
+    {
+      "actual": 3021.81,
+      "predicted": 4601.53
+    },
+    {
+      "actual": 3392.98,
+      "predicted": 5470.28
+    },
+    {
+      "actual": 3443.06,
+      "predicted": 5447.84
+    },
+    {
+      "actual": 2699.57,
+      "predicted": 4056.04
+    },
+    {
+      "actual": 20277.81,
+      "predicted": 5441.55
+    },
+    {
+      "actual": 8932.08,
+      "predicted": 10380.23
+    },
+    {
+      "actual": 1632.04,
+      "predicted": 2941.21
+    },
+    {
+      "actual": 9566.99,
+      "predicted": 10939.84
+    },
+    {
+      "actual": 4391.65,
+      "predicted": 5864.99
+    },
+    {
+      "actual": 7196.87,
+      "predicted": 8456.64
+    },
+    {
+      "actual": 7323.73,
+      "predicted": 3655.41
+    },
+    {
+      "actual": 8410.05,
+      "predicted": 9863.45
+    },
+    {
+      "actual": 2719.28,
+      "predicted": 4585.06
+    },
+    {
+      "actual": 11658.12,
+      "predicted": 12631.72
+    },
+    {
+      "actual": 12146.97,
+      "predicted": 14535.33
+    },
+    {
+      "actual": 13607.37,
+      "predicted": 14044.71
+    },
+    {
+      "actual": 60021.4,
+      "predicted": 43675.81
+    },
+    {
+      "actual": 13747.87,
+      "predicted": 13192.69
+    },
+    {
+      "actual": 12029.29,
+      "predicted": 12541.34
+    },
+    {
+      "actual": 6113.23,
+      "predicted": 6629.49
+    },
+    {
+      "actual": 8059.68,
+      "predicted": 8898.44
+    },
+    {
+      "actual": 25333.33,
+      "predicted": 12149.21
+    },
+    {
+      "actual": 37465.34,
+      "predicted": 37249.85
+    },
+    {
+      "actual": 47055.53,
+      "predicted": 44807.71
+    },
+    {
+      "actual": 12949.16,
+      "predicted": 14202.83
+    },
+    {
+      "actual": 13831.12,
+      "predicted": 14644.11
+    },
+    {
+      "actual": 13887.2,
+      "predicted": 14784.58
+    },
+    {
+      "actual": 3925.76,
+      "predicted": 6508.87
+    },
+    {
+      "actual": 47403.88,
+      "predicted": 47880.47
+    },
+    {
+      "actual": 8534.67,
+      "predicted": 9334.43
+    }
+  ],
+  "observed": {
+    "mean_charges": 13279.121486655948,
+    "smoking": [
+      {
+        "group": "no",
+        "mean": 8440.660306508938,
+        "n": 1063
+      },
+      {
+        "group": "yes",
+        "mean": 32050.23183153285,
+        "n": 274
+      }
+    ],
+    "region": [
+      {
+        "group": "northeast",
+        "mean": 13406.384516385804,
+        "n": 324
+      },
+      {
+        "group": "northwest",
+        "mean": 12450.840843950617,
+        "n": 324
+      },
+      {
+        "group": "southeast",
+        "mean": 14735.41143760989,
+        "n": 364
+      },
+      {
+        "group": "southwest",
+        "mean": 12346.937377292308,
+        "n": 325
+      }
+    ]
+  },
+  "caveat": "Historical test partition was already used in V1; this is a retrospective audit, not external validation. Selection and interval calibration do not use that partition."
+}

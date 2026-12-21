@@ -16,3 +16,13 @@ Thumbs.db
 .meta-panel-trigger
 meta.bat
 meta
+
+# InsuraLens v2 runtime files (trained locally and never committed)
+v2/.venv/
+v2/frontend/node_modules/
+v2/artifacts/model.joblib
+v2/artifacts/model.tmp
+v2/artifacts/metrics.tmp
+v2/artifacts/history.sqlite3*
+v2/artifacts/*.lock
+v2/artifacts/catboost_info/

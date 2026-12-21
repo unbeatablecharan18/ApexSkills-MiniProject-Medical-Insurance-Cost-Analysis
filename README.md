@@ -1,3 +1,24 @@
+# InsuraLens AI 2.0 — Medical Insurance Cost Analytics
+
+**New:** The original mini-project has been extended into a complete local web application. The original dataset, notebook, model outputs, graphs and CLI predictor are preserved.
+
+![InsuraLens dashboard](v2/dashboard-preview.png)
+
+## Launch the upgraded application (Windows)
+
+1. Download or clone this repository.
+2. Install Python 3.12 or 3.13 if needed.
+3. Double-click **START-INSURALENS.bat**. On first run it installs pinned dependencies and trains a model locally. Keep the terminal open.
+4. Open http://127.0.0.1:8000 if the browser does not open automatically.
+
+No AWS, API keys, login or paid APIs are required. Internet access is needed only for first-time package installation. The built frontend is included; Node.js is needed only if rebuilding the frontend.
+
+Read [v2 documentation](v2/README.md) and [verification results](v2/TEST-RESULTS.md) for methods, setup, validation and limitations.
+
+---
+
+## Original V1 project documentation (preserved)
+
 # Medical Insurance Cost Analysis & Prediction
 
 ## Project Overview
